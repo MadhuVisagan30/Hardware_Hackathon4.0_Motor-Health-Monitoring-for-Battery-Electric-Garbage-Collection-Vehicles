@@ -1,0 +1,1 @@
+# Hardware_Hackathon4.0_Motor-Health-Monitoring-for-Battery-Electric-Garbage-Collection-Vehicles
